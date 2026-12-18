@@ -1,9 +1,9 @@
 {
   "name": "sidequest-events",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Find US events, pickup games with room for your group, local charts and venue schedules. Check reported ticket prices.",
   "author": {
-    "name": "SideQuest",
+    "name": "DoSideQuests.com",
     "url": "https://dosidequests.com",
     "email": "support@dosidequests.com"
   },
@@ -17,7 +17,6 @@
     "ticket-prices"
   ],
   "displayName": "SideQuest Events",
-  "icon": "./assets/logo.png",
   "documentationUrl": "https://dosidequests.com/mcp/docs",
   "supportUrl": "https://dosidequests.com/support",
   "privacyPolicyUrl": "https://dosidequests.com/privacy",
