@@ -8,7 +8,7 @@
       "name": "sidequest-events",
       "source": {
         "source": "local",
-        "path": "./plugins/sidequest-events"
+        "path": "./clients/sidequest-events"
       },
       "policy": {
         "installation": "AVAILABLE",
