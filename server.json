@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.dosidequests/sidequest",
+  "title": "SideQuest",
+  "description": "Find local events, pickup games, venues and weekly rankings in US cities.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dosidequests.com/mcp"
+    }
+  ],
+  "websiteUrl": "https://dosidequests.com",
+  "icons": [
+    {
+      "src": "https://dosidequests.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
+}

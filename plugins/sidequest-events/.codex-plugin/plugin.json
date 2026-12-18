@@ -1,0 +1,47 @@
+{
+  "name": "sidequest-events",
+  "version": "1.1.0",
+  "description": "Find US events, pickup games with room for your group, local charts and venue schedules. Check reported ticket prices.",
+  "author": {
+    "name": "SideQuest",
+    "url": "https://dosidequests.com",
+    "email": "support@dosidequests.com"
+  },
+  "homepage": "https://dosidequests.com",
+  "repository": "https://github.com/ImmortalWalrus/sidequest-plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "events",
+    "pickup-games",
+    "venues",
+    "ticket-prices"
+  ],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SideQuest Events",
+    "shortDescription": "Local events and pickup games",
+    "longDescription": "Find things to do in US cities, from free events to pickup games. Check reported open spots for your group, compare available ticket prices and explore local charts. SideQuest links to event and venue pages. It cannot reserve tickets or change your account.",
+    "developerName": "SideQuest",
+    "category": "Entertainment",
+    "capabilities": [
+      "Find events by city and date",
+      "Find pickup games with enough openings",
+      "Compare listed prices",
+      "Explore venues and schedules",
+      "Read local Top 10 charts"
+    ],
+    "websiteURL": "https://dosidequests.com",
+    "supportURL": "https://dosidequests.com/support",
+    "privacyPolicyURL": "https://dosidequests.com/privacy",
+    "termsOfServiceURL": "https://dosidequests.com/terms",
+    "defaultPrompt": [
+      "Find pickup soccer in San Diego, CA with spots for three people this week.",
+      "What free things are on this weekend in New York, NY?",
+      "What is coming up at Humphreys Backstage Live in San Diego, CA?"
+    ],
+    "brandColor": "#101B21",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

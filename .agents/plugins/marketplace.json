@@ -1,0 +1,20 @@
+{
+  "name": "sidequest-tools",
+  "interface": {
+    "displayName": "SideQuest"
+  },
+  "plugins": [
+    {
+      "name": "sidequest-events",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sidequest-events"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Entertainment"
+    }
+  ]
+}

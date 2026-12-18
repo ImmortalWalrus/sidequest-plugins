@@ -1,0 +1,19 @@
+{
+  "name": "sidequest-tools",
+  "metadata": {
+    "description": "Find US events, pickup games with room for your group, local charts and venue schedules. Check reported ticket prices.",
+    "version": "1.1.0"
+  },
+  "owner": {
+    "name": "SideQuest",
+    "email": "support@dosidequests.com"
+  },
+  "plugins": [
+    {
+      "name": "sidequest-events",
+      "description": "Find US events, pickup games with room for your group, local charts and venue schedules. Check reported ticket prices.",
+      "version": "1.1.0",
+      "source": "./plugins/sidequest-events"
+    }
+  ]
+}
